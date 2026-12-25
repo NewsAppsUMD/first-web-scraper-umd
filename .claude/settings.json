@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "deny": [
+      "Edit(/data/**)",
+      "Edit(/check.py)",
+      "Edit(/compare.py)",
+      "Read(.env)",
+      "Bash(git commit *)",
+      "Bash(pip install *)"
+    ]
+  }
+}

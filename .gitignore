@@ -1,36 +1,15 @@
-*.DS_Store
-*.py[cod]
+# Secrets. Never commit these.
+.env
 
-# C extensions
-*.so
+# Python
+.venv/
+__pycache__/
+*.pyc
 
-# Packages
-*.egg
-*.egg-info
-dist
-build
-eggs
-parts
-bin
-var
-sdist
-develop-eggs
-.installed.cfg
-lib
-lib64
+# Finished versions and teaching notes. Not for the public repository.
+instructor/
 
-# Installer logs
-pip-log.txt
+# Documentation build
+docs/_build/
 
-# Unit test / coverage reports
-.coverage
-.tox
-nosetests.xml
-
-# Translations
-*.mo
-
-# Mr Developer
-.mr.developer.cfg
-.project
-.pydevproject
+.DS_Store

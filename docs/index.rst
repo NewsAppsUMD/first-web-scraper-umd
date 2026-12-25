@@ -3,6 +3,10 @@
 First web scraper
 =================
 
+.. note::
+
+   This is an older version of the tutorial. The current one, which scrapes a campus police log, is in the `code repository <https://github.com/NewsAppsUMD/first-web-scraper-umd/>`__.
+
 A step-by-step guide to writing a web scraper with Python.
 
 The course assumes the reader has little experience with Python and the command line, covering a number of fundamental skills that can be applied to other problems.

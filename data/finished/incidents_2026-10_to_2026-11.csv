@@ -1,0 +1,440 @@
+case_number,occurred,reported,type,disposition,location
+2026-00263787,09/29/2026 14:00:00,10/01/2026 - 15:09,Theft,Arrest,4100 block of Campus Dr
+2026-00263809,10/01/2026 16:00:00,10/01/2026 - 16:28,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00263930,09/27/2026 12:00:00,10/01/2026 - 19:19,Stolen Motor Vehicle,Active/Pending,Lot 11b
+2026-00264058,10/01/2026 23:00:00,10/01/2026 - 23:10,Injured/Sick Person,CBE,7400 block of Baltimore Ave
+2026-00264153,10/01/2026 23:58:00,10/01/2026 - 23:58,DWI/DUI,Arrest,University Blvd
+2026-00264180,09/28/2026 15:00:00,10/02/2026 - 00:10,Theft,Investigation Pending,7600 block of Regents Dr
+2026-00264710,10/01/2026 18:00:00,10/02/2026 - 09:23,Missing Person/Runaway,CBE,4300 block of Knox Rd
+2026-00264733,10/01/2026 16:00:00,10/02/2026 - 11:01,Suspicious Activity,CBE,4100 block of Valley Dr
+2026-00264868,09/28/2026 21:00:00,10/02/2026 - 17:40,Telephone/EMail Misuse,Investigation Pending,7000 block of Preinkert Dr
+2026-00265012,10/02/2026 18:08:00,10/02/2026 - 20:02,Injured/Sick Person,CBE,7500 block of Baltimore Ave
+2026-00265259,10/03/2026 00:30:00,10/03/2026 - 00:36,Injured/Sick Person,CBE,College Ave
+2026-00265261,10/03/2026 00:48:00,10/03/2026 - 00:48,DWI/DUI,Arrest,University Blvd
+2026-00265266,10/03/2026 01:01:00,10/03/2026 - 01:01,DWI/DUI,Arrest,7500 block of Baltimore Ave
+2026-00265876,10/03/2026 00:09:00,10/04/2026 - 00:09,Injured/Sick Person,CBE,8900 block of Paint Branch Dr
+2026-00265896,10/04/2026 00:33:00,10/04/2026 - 00:33,Warrant/Summons Service,Arrest,University Blvd
+2026-00265972,10/04/2026 01:55:00,10/04/2026 - 01:55,Injured/Sick Person,CBE,Baltimore Ave
+2026-00265975,10/04/2026 02:01:00,10/04/2026 - 02:01,Emergency Petition,CBE,7500 block of Calvert Service Ln
+2026-00266244,10/04/2026 10:38:00,10/04/2026 - 10:38,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00266272,10/04/2026 12:13:00,10/04/2026 - 12:13,Injured/Sick Person,CBE,4100 block of Stadium Dr
+2026-00266280,10/04/2026 12:46:00,10/04/2026 - 12:46,Other Incident,CBE,4300 block of Rowalt Dr
+2026-00266284,10/02/2026 23:00:00,10/04/2026 - 13:08,Stolen Motor Vehicle,Active/Pending,8500 block of Boteler Ln
+2026-00266309,10/04/2026 14:38:00,10/04/2026 - 14:38,Injured/Sick Person,CBE,7600 block of Library Ln
+2026-00266310,10/04/2026 14:46:00,10/04/2026 - 14:46,Injured/Sick Person,CBE,7500 block of Calvert Service Ln
+2026-00266316,10/04/2026 15:44:00,10/04/2026 - 15:44,Injured/Sick Person,CBE,8500 block of Paint Branch Dr
+2026-00266405,10/04/2026 17:25:00,10/04/2026 - 17:25,Injured/Sick Person,CBE,Guilford Rd
+2026-00267084,10/05/2026 08:45:00,10/05/2026 - 09:11,Accident,CBE,Farm Dr
+2026-00267239,09/23/2026 11:00:00,10/05/2026 - 10:58,Stolen Motor Vehicle,Active/Pending,8500 block of Paint Branch Dr
+2026-00267238,09/23/2026 11:00:00,10/05/2026 - 11:02,Stolen Motor Vehicle,Active/Pending,8500 block of Paint Branch Dr
+2026-00267400,10/05/2026 15:08:00,10/05/2026 - 15:08,Emergency Petition,CBE,4200 block of Chapel Ln
+2026-00267678,10/05/2026 22:05:00,10/05/2026 - 22:05,Emergency Petition,CBE,4200 block of Farm Dr
+2026-00267937,10/06/2026 01:35:00,10/06/2026 - 01:42,Emergency Petition,CBE,90 Stadium Dr
+2026-00268180,10/05/2026 18:00:00,10/06/2026 - 09:09,Damage to State Property,CBE,4100 block of Fieldhouse Dr
+2026-00268378,10/06/2026 14:20:00,10/06/2026 - 14:20,Emergency Petition,CBE,4200 block of Chapel Ln
+2026-00268414,09/30/2026 14:30:00,10/06/2026 - 15:50,Other Incident,Active/Pending,7600 block of Mowatt Ln
+2026-00268408,10/06/2026 16:24:00,10/06/2026 - 16:24,Emergency Petition,CBE,4200 block of Chapel Ln
+2026-00268931,10/07/2026 08:46:00,10/07/2026 - 08:46,Emergency Petition,CBE,3900 block of Campus Dr
+2026-00268968,10/07/2026 10:25:00,10/07/2026 - 10:34,Assist Other Agency,CBE,4300 block of Knox Rd
+2026-00269148,10/07/2026 15:15:00,10/07/2026 - 15:18,Assist Other Agency,CBE,7700 block of Baltimore Ave
+2026-00269161,10/07/2026 16:10:00,10/07/2026 - 16:10,Damage to State Property,CBE,4400 block of Rossborough Ln
+2026-00269222,10/07/2026 18:30:00,10/07/2026 - 18:51,Assist Other Agency,CBE,4600 block of Harvard Rd
+2026-00269236,10/07/2026 19:20:00,10/07/2026 - 20:03,Other Incident,CBE,4200 block of Lehigh Rd
+2026-00269243,09/25/2026 00:00:00,10/07/2026 - 20:27,Other Incident,CBE,4200 block of Valley Dr
+2026-00269248,09/30/2026 16:00:00,10/07/2026 - 20:51,Other Incident,Active/Pending,7500 block of Regents Dr
+2026-00269254,10/01/2026 09:00:00,10/07/2026 - 21:20,Vandalism,Investigation Pending,7500 block of Regents Dr
+2026-00269255,10/07/2026 19:15:00,10/07/2026 - 22:02,Assist Other Agency,CBE,Norwich Rd
+2026-00269388,10/07/2026 23:33:00,10/07/2026 - 23:33,Injured/Sick Person,CBE,4100 block of Valley Dr
+2026-00269738,10/08/2026 09:27:00,10/08/2026 - 09:27,Other Incident,CBE,3900 block of Denton Service Ln
+2026-00269755,10/08/2026 11:27:00,10/08/2026 - 11:36,Theft,Active/Pending,3900 block of Campus Dr
+2026-00269767,10/08/2026 12:29:00,10/08/2026 - 12:29,False Report/Statement,Arrest,8700 block of Baltimore Ave
+2026-00269793,10/08/2026 13:48:00,10/08/2026 - 13:50,Accident,Active/Pending,Regents Dr
+2026-00269807,10/08/2026 14:47:00,10/08/2026 - 14:47,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00269845,10/08/2026 16:25:00,10/08/2026 - 17:45,Theft,Summons Issued,7600 block of Library Ln
+2026-00269925,10/08/2026 20:00:00,10/08/2026 - 20:48,Assist Other Agency,Active/Pending,4700 block of Norwich Rd
+2026-00270011,10/08/2026 22:53:00,10/08/2026 - 22:53,Injured/Sick Person,CBE,7600 block of Library Ln
+2026-00270026,10/08/2026 23:15:00,10/08/2026 - 23:15,Injured/Sick Person,CBE,4600 block of College Ave
+2026-00270099,10/09/2026 00:13:00,10/09/2026 - 00:13,Injured/Sick Person,CBE,7300 block of Baltimore Ave
+2026-00270163,10/09/2026 00:40:00,10/09/2026 - 00:46,Dept Property Damage/Loss,CBE,7600 block of Regents Dr
+2026-00270166,10/09/2026 00:55:00,10/09/2026 - 00:55,Burglary,Arrest,Yale Ave
+2026-00270264,10/09/2026 02:00:00,10/09/2026 - 02:31,Disorderly Conduct,Arrest,8000 block of La Plata Dr
+2026-00270592,10/09/2026 08:37:00,10/09/2026 - 08:37,Other Incident,CBE,Yale Ave
+2026-00270630,10/09/2026 10:18:00,10/09/2026 - 10:18,Trespassing,Arrest,8000 block of Regents Dr
+2026-00270643,10/09/2026 10:54:00,10/09/2026 - 10:54,Other Incident,CBE,4200 block of Lehigh Rd
+2026-00270690,10/09/2026 14:00:00,10/09/2026 - 15:00,Theft,Investigation Pending,4100 block of Campus Dr
+2026-00270967,10/09/2026 19:28:00,10/09/2026 - 19:28,DWI/DUI,Arrest,University Blvd
+2026-00270982,10/08/2026 09:30:00,10/09/2026 - 19:50,Assist Other Agency,CBE,Greenbelt Rd
+2026-00271008,10/09/2026 20:52:00,10/09/2026 - 20:52,Dept Property Damage/Loss,Active/Pending,4100 block of Terrapin Trl
+2026-00271270,10/09/2026 23:40:00,10/09/2026 - 23:43,Assist Other Agency,CBE,7300 block of Baltimore Ave
+2026-00271290,10/10/2026 00:07:00,10/10/2026 - 00:07,DWI/DUI,Arrest,University Blvd
+2026-00271529,10/10/2026 03:59:00,10/10/2026 - 03:59,DWI/DUI,Arrest,University Blvd
+2026-00271645,10/10/2026 10:59:00,10/10/2026 - 10:59,Injured/Sick Person,CBE,7800 block of Alumni Dr
+2026-00272119,10/10/2026 22:37:00,10/10/2026 - 22:37,Injured/Sick Person,CBE,"Marathon, Marathon Deli at 7412 Baltimore Ave"
+2026-00272407,10/11/2026 02:00:00,10/11/2026 - 02:07,Disorderly Conduct,Arrest,Baltimore Ave
+2026-00272567,10/11/2026 10:52:00,10/11/2026 - 10:52,Assist Other Agency,CBE,8700 block of Baltimore Ave
+2026-00272611,10/08/2026 18:24:00,10/11/2026 - 14:06,Hate Bias Incident,CBE,7500 block of Baltimore Ave
+2026-00273893,10/09/2026 00:36:00,10/12/2026 - 17:17,Assist Other Agency,Active/Pending,4600 block of Norwich Rd
+2026-00274589,10/13/2026 09:54:00,10/13/2026 - 09:54,Other Incident,CBE,300 block of Ehrensberger Dr
+2026-00274642,10/13/2026 10:00:00,10/13/2026 - 11:56,Harassment/Stalking,CBE,3400 block of Tulane Dr
+2026-00274643,10/12/2026 13:30:00,10/13/2026 - 12:10,Burglary,Unfounded,4200 block of Stadium Dr
+2026-00274651,10/13/2026 13:07:00,10/13/2026 - 13:07,Recovered Stolen Motor Vehicle,CBE,8900 block of Paint Branch Dr
+2026-00274704,10/10/2026 11:30:00,10/13/2026 - 15:53,Theft,Investigation Pending,Lot 11b
+2026-00274837,10/13/2026 19:28:00,10/13/2026 - 19:28,Injured/Sick Person,CBE,8000 block of Regents Dr
+2026-00275154,10/14/2026 02:10:00,10/14/2026 - 02:18,Suspicious Activity,CBE,4400 block of Lehigh Rd
+2026-00275179,10/14/2026 04:42:00,10/14/2026 - 04:42,Emergency Petition,CBE,4200 block of Farm Dr
+2026-00275235,10/14/2026 08:16:00,10/14/2026 - 08:16,Theft,Arrest,4200 block of Stadium Dr
+2026-00275291,10/09/2026 14:00:00,10/14/2026 - 12:05,Theft,Investigation Pending,7500 block of Calvert Service Ln
+2026-00275307,10/13/2026 16:00:00,10/14/2026 - 15:16,Theft,Investigation Pending,7600 block of Mowatt Ln
+2026-00275330,10/09/2026 15:55:00,10/14/2026 - 15:27,Theft,Investigation Pending,7600 block of Mowatt Ln
+2026-00275382,10/14/2026 17:30:00,10/14/2026 - 17:34,Injured/Sick Person,CBE,Baltimore Ave
+2026-00275386,10/14/2026 17:50:00,10/14/2026 - 17:50,Injured/Sick Person,CBE,7700 block of Alumni Dr
+2026-00275414,10/14/2026 18:20:00,10/14/2026 - 19:12,Dept Property Damage/Loss,CBE,S 495 / W Landover Rd
+2026-00275421,10/14/2026 18:20:00,10/14/2026 - 19:23,Theft,Investigation Pending,4100 block of Stadium Dr
+2026-00275443,10/12/2026 19:00:00,10/14/2026 - 20:59,Theft,Investigation Pending,4400 block of Lehigh Rd
+2026-00275668,10/14/2026 20:00:00,10/15/2026 - 00:23,Theft,Investigation Pending,7600 block of Mowatt Ln
+2026-00275707,10/15/2026 00:56:00,10/15/2026 - 00:56,Injured/Sick Person,CBE,7800 block of Regents Dr
+2026-00275889,10/14/2026 19:00:00,10/15/2026 - 08:30,Damage to State Property,Active/Pending,4000 block of Union Dr
+2026-00275892,10/14/2026 10:50:00,10/15/2026 - 09:18,Pedestrian Struck,CBE,7700 block of Alumni Dr
+2026-00275962,10/15/2026 09:00:00,10/15/2026 - 11:15,Accident,CBE,Campus Dr / Rossborough Lane
+2026-00276102,10/15/2026 13:35:00,10/15/2026 - 13:35,Pedestrian Struck,CBE,4100 block of Campus Dr
+2026-00276278,10/15/2026 20:45:00,10/15/2026 - 20:52,Injured/Sick Person,CBE,8500 block of Paint Branch Dr
+2026-00276465,10/15/2026 23:47:00,10/15/2026 - 23:47,CDS Violation,CBE,7200 block of Preinkert Dr
+2026-00276903,10/16/2026 03:42:00,10/16/2026 - 03:42,Injured/Sick Person,CBE,4300 block of Knox Rd
+2026-00277137,09/29/2025 13:27:00,10/16/2026 - 11:47,Police Information,Active/Pending,4100 block of Valley Dr
+2026-00277195,10/16/2026 14:20:00,10/16/2026 - 14:31,Injured/Sick Person,CBE,4400 block of Stadium Dr
+2026-00277213,10/16/2026 14:40:00,10/16/2026 - 14:40,Other Incident,Active/Pending,4100 block of Campus Dr
+2026-00277284,10/15/2026 17:30:00,10/16/2026 - 15:53,Theft,Investigation Pending,"Frat 1, Greek House 1, KA, Kappa Alpha, Kappa Alpha Fraternity at 1 Fraternity Row"
+2026-00277337,10/16/2026 17:14:00,10/16/2026 - 17:14,Alcohol Violation,Arrest,Norwich Rd
+2026-00277422,10/16/2026 17:56:00,10/16/2026 - 17:56,Assist Other Agency,CBE,7500 block of Baltimore Ave
+2026-00277472,10/16/2026 18:26:00,10/16/2026 - 18:26,Emergency Petition,CBE,4300 block of Stadium Dr
+2026-00277488,10/16/2026 18:59:00,10/16/2026 - 18:59,Injured/Sick Person,CBE,7800 block of Championship Ln
+2026-00277512,10/16/2026 17:40:00,10/16/2026 - 19:38,Theft,Investigation Pending,4100 block of Stadium Dr
+2026-00277677,10/16/2026 22:24:00,10/16/2026 - 22:24,Injured/Sick Person,CBE,4200 block of Lehigh Rd
+2026-00277726,10/16/2026 23:11:00,10/16/2026 - 23:44,DWI/DUI,Arrest,University Blvd
+2026-00277825,10/17/2026 01:40:00,10/17/2026 - 01:40,Injured/Sick Person,CBE,8100 block of Baltimore Ave
+2026-00277826,10/16/2026 23:44:00,10/17/2026 - 01:44,Accident - Departmental,CBE,University Blvd
+2026-00277844,10/17/2026 02:00:00,10/17/2026 - 02:49,Assist Other Agency,CBE,10050 Baltimore Ave
+2026-00277845,10/17/2026 03:00:00,10/17/2026 - 03:00,Injured/Sick Person,CBE,4400 block of Lehigh Rd
+2026-00277846,10/17/2026 01:40:00,10/17/2026 - 03:16,Injured/Sick Person,CBE,7500 block of Baltimore Ave
+2026-00277855,10/17/2026 03:34:00,10/17/2026 - 04:08,Dept Property Damage/Loss,CBE,4100 block of Stadium Dr
+2026-00277918,10/16/2026 18:30:00,10/17/2026 - 06:48,Injured/Sick Person,CBE,7500 block of Calvert Service Ln
+2026-00277950,10/17/2026 09:30:00,10/17/2026 - 10:10,Damage to State Property,CBE,4000 block of Fieldhouse Dr
+2026-00278023,10/17/2026 13:23:00,10/17/2026 - 13:23,Injured/Sick Person,CBE,"PGUC, UMGC Parking Garage at 347 Ehrensberger Dr"
+2026-00278166,10/17/2026 18:07:00,10/17/2026 - 18:07,DWI/DUI,Arrest,"Drazek Circle, UMGC at 346 Ehrensberger Dr"
+2026-00278170,10/17/2026 18:36:00,10/17/2026 - 18:36,Domestic,CBE,Lot 4B
+2026-00278172,10/17/2026 18:48:00,10/17/2026 - 18:48,DWI/DUI,Arrest,University Blvd
+2026-00278181,10/01/2026 17:00:00,10/17/2026 - 19:34,Theft,Investigation Pending,4100 block of Campus Dr
+2026-00278194,10/17/2026 20:43:00,10/17/2026 - 20:43,DWI/DUI,Arrest,Lot 11b
+2026-00278273,10/17/2026 22:15:00,10/17/2026 - 22:36,Dept Property Damage/Loss,CBE,7500 block of Baltimore Ave
+2026-00278279,10/17/2026 22:38:00,10/17/2026 - 22:38,Vandalism,Investigation Pending,4200 block of Farm Dr
+2026-00278396,10/17/2026 14:29:00,10/17/2026 - 23:39,Theft,Investigation Pending,Lehigh Rd
+2026-00278364,10/17/2026 23:44:00,10/17/2026 - 23:44,DWI/DUI,Arrest,University Blvd
+2026-00278365,10/17/2026 23:45:00,10/17/2026 - 23:50,Disorderly Conduct,Arrest,7500 block of Baltimore Ave
+2026-00278391,10/18/2026 00:42:00,10/18/2026 - 00:42,Injured/Sick Person,CBE,Shake Shack at 4394 Knox Rd
+2026-00278397,10/18/2026 01:51:00,10/18/2026 - 01:51,DWI/DUI,Arrest,University Blvd
+2026-00278451,10/17/2026 23:44:00,10/18/2026 - 05:32,Warrant/Summons Service,Arrest,University Blvd
+2026-00278759,10/17/2026 13:00:00,10/18/2026 - 10:47,Theft,Unfounded,7800 block of Alumni Dr
+2026-00278839,10/18/2026 14:19:00,10/18/2026 - 14:19,Injured/Sick Person,CBE,4200 block of Valley Dr
+2026-00279030,10/18/2026 16:50:00,10/18/2026 - 19:11,Theft,Investigation Pending,4100 block of Stadium Dr
+2026-00279044,10/18/2026 03:09:00,10/18/2026 - 19:47,Theft,Active/Pending,7500 block of Baltimore Ave
+2026-00279100,10/19/2026 22:15:00,10/18/2026 - 22:42,Indecent Exposure,Arrest,Baltimore Ave
+2026-00279485,10/16/2026 19:00:00,10/19/2026 - 08:15,Vandalism,Investigation Pending,7800 block of Alumni Dr
+2026-00279612,10/07/2026 13:33:00,10/19/2026 - 11:34,Theft,Unfounded,7200 block of Preinkert Dr
+2026-00279629,10/19/2026 12:27:00,10/19/2026 - 12:27,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00279726,10/18/2026 04:30:00,10/19/2026 - 13:21,Suspicious Activity,CBE,815 at 7401 Baltimore Ave
+2026-00279820,10/19/2026 15:25:00,10/19/2026 - 16:18,Assist Other Agency,CBE,4200 block of Metzerott Rd
+2026-00279911,10/19/2026 18:45:00,10/19/2026 - 18:45,Emergency Petition,CBE,7200 block of Preinkert Dr
+2026-00279913,10/19/2026 17:30:00,10/19/2026 - 19:41,Injured/Sick Person,CBE,7700 block of Alumni Dr
+2026-00279914,10/19/2026 19:58:00,10/19/2026 - 19:58,Check on the  Welfare,CBE,7800 block of Regents Dr
+2026-00280500,10/16/2026 15:30:00,10/20/2026 - 10:58,Theft,Active/Pending,Barry P. Gossett Basketball Performance Center at 8454 Paint Branch Dr
+2026-00280516,10/20/2026 11:18:00,10/20/2026 - 11:18,Theft,CBE,8000 block of Regents Dr
+2026-00280530,08/31/2026 08:00:00,10/20/2026 - 12:17,Other Incident,Active/Pending,4100 block of Stadium Dr
+2026-00280719,09/15/2026 00:00:00,10/20/2026 - 17:01,Theft,Investigation Pending,4100 block of Campus Dr
+2026-00280724,10/20/2026 16:00:00,10/20/2026 - 17:24,Theft,Investigation Pending,4100 block of Stadium Dr
+2026-00280835,10/20/2026 20:26:00,10/20/2026 - 20:42,Assist Other Agency,CBE,7500 block of Rhode Island Ave
+2026-00280838,10/20/2026 20:20:00,10/20/2026 - 21:32,Theft,Investigation Pending,4100 block of Valley Dr
+2026-00281020,10/21/2026 01:19:00,10/21/2026 - 01:19,Damage to State Property,CBE,"Frat 10, House 10 at 10 Fraternity Row"
+2026-00281328,10/21/2026 11:10:00,10/21/2026 - 12:10,Injured/Sick Person,CBE,7600 block of Mowatt Ln
+2026-00281331,10/21/2026 12:10:00,10/21/2026 - 12:18,Other Incident,CBE,4000 block of Union Dr
+2026-00281332,10/21/2026 12:25:00,10/21/2026 - 12:27,Injured/Sick Person,CBE,4100 block of Union Ln
+2026-00281352,10/09/2026 17:00:00,10/21/2026 - 13:43,Theft,Investigation Pending,3400 block of Tulane Dr
+2026-00281429,10/21/2026 15:51:00,10/21/2026 - 15:51,Injured/Sick Person,CBE,8100 block of Paint Branch Dr
+2026-00282005,10/21/2026 18:10:00,10/22/2026 - 09:36,Suspicious Activity,Active/Pending,4400 block of Technology Dr
+2026-00282093,10/22/2026 07:30:00,10/22/2026 - 11:26,Assist Other Agency,CBE,7500 block of Baltimore Ave
+2026-00282146,10/22/2026 12:15:00,10/22/2026 - 13:05,Accident,Active/Pending,Lot Y
+2026-00282162,10/22/2026 14:24:00,10/22/2026 - 14:24,Other Incident,CBE,4200 block of Valley Dr
+2026-00282169,10/17/2026 22:00:00,10/22/2026 - 14:32,Hate Bias Incident,Active/Pending,8000 block of La Plata Dr
+2026-00282313,10/22/2026 18:05:00,10/22/2026 - 18:06,Dept Property Damage/Loss,CBE,40 W Baltimore National Pkwy
+2026-00282391,10/22/2026 20:00:00,10/22/2026 - 20:05,Alarm,CBE,4300 block of Rowalt Dr
+2026-00282544,10/23/2026 01:00:00,10/23/2026 - 01:05,Assist Other Agency,CBE,7400 block of Baltimore Ave
+2026-00282629,10/23/2026 02:49:00,10/23/2026 - 03:38,Warrant/Summons Service,Arrest,Baltimore Ave
+2026-00282886,10/23/2026 04:00:00,10/23/2026 - 12:16,Theft from Auto,Investigation Pending,Lot 11b
+2026-00282912,10/23/2026 13:40:00,10/23/2026 - 13:40,Injured/Sick Person,CBE,4200 block of Valley Dr
+2026-00283272,10/23/2026 18:00:00,10/23/2026 - 20:33,Theft,Investigation Pending,4300 block of Stadium Dr
+2026-00283673,10/24/2026 03:21:00,10/24/2026 - 03:21,Traffic Arrest,Arrest,Baltimore Ave
+2026-00283697,10/24/2026 04:21:00,10/24/2026 - 04:21,DWI/DUI,Arrest,Baltimore Ave
+2026-00283727,10/24/2026 06:04:00,10/24/2026 - 06:08,Assist Other Agency,CBE,4300 block of Knox Rd
+2026-00283738,10/24/2026 01:15:00,10/24/2026 - 07:28,Theft,Active/Pending,Regents Dr
+2026-00284126,10/24/2026 16:52:00,10/24/2026 - 16:57,Assist Other Agency,CBE,E 32 Eb Just Before 95 Exit Hwy
+2026-00284170,10/24/2026 18:43:00,10/24/2026 - 18:43,Damaged Property,CBE,3400 block of Tulane Dr
+2026-00284183,10/24/2026 09:57:00,10/24/2026 - 19:07,Theft,Investigation Pending,3900 block of Campus Dr
+2026-00284368,10/24/2026 23:57:00,10/24/2026 - 23:57,DWI/DUI,Arrest,8400 block of Baltimore Ave
+2026-00284409,10/25/2026 01:03:00,10/25/2026 - 01:03,DWI/DUI,Arrest,Hotel Dr
+2026-00284728,10/25/2026 10:15:00,10/25/2026 - 10:15,Warrant/Summons Service,Arrest,7000 block of Preinkert Dr
+2026-00284897,10/25/2026 15:40:00,10/25/2026 - 15:40,Injured/Sick Person,CBE,Engineering Fields
+2026-00284960,10/25/2026 18:16:00,10/25/2026 - 18:17,Suspicious Activity,Active/Pending,"Capital One Field, Football Stadium, SECU Stadium"
+2026-00285068,10/25/2026 21:30:00,10/25/2026 - 21:30,Injured/Sick Person,CBE,7600 block of Baltimore Ave
+2026-00285071,10/25/2026 12:40:00,10/25/2026 - 22:06,Dept Property Damage/Loss,CBE,7500 block of Baltimore Ave
+2026-00285228,10/26/2026 01:17:00,10/26/2026 - 01:17,DWI/DUI,Arrest,Baltimore Ave
+2026-00285284,10/26/2026 06:50:00,10/26/2026 - 06:56,Emergency Petition,CBE,4200 block of Farm Dr
+2026-00285391,10/26/2026 10:35:00,10/26/2026 - 10:39,Fire,CBE,4200 block of Farm Dr
+2026-00285397,10/26/2026 10:52:00,10/26/2026 - 10:52,Emergency Petition,CBE,8700 block of 35th Ave
+2026-00285426,10/21/2026 22:08:00,10/26/2026 - 12:13,Burglary,Warrant Issued,7700 block of Alumni Dr
+2026-00285455,10/26/2026 15:14:00,10/26/2026 - 15:14,Emergency Petition,CBE,7900 block of Regents Dr
+2026-00285473,10/26/2026 15:57:00,10/26/2026 - 15:57,Injured/Sick Person,CBE,4200 block of Farm Dr
+2026-00285535,10/26/2026 18:27:00,10/26/2026 - 18:27,Emergency Petition,CBE,7600 block of Preinkert Dr
+2026-00285959,10/27/2026 05:37:00,10/27/2026 - 05:37,Recovered Stolen Motor Vehicle,Active/Pending,4300 block of Terrapin Trl
+2026-00286127,10/27/2026 12:16:00,10/27/2026 - 12:16,Vandalism,Investigation Pending,8100 block of Regents Dr
+2026-00286133,10/27/2026 12:44:00,10/27/2026 - 12:44,Assist Other Agency,CBE,7300 block of Baltimore Ave
+2026-00286136,10/27/2026 12:58:00,10/27/2026 - 13:18,Other Incident,Active/Pending,4100 block of Campus Dr
+2026-00286206,10/07/2026 08:00:00,10/27/2026 - 16:22,Fraud,Active/Pending,8600 block of Boteler Ln
+2026-00286257,10/27/2026 18:40:00,10/27/2026 - 18:40,Emergency Petition,CBE,4200 block of Chapel Ln
+2026-00286308,10/27/2026 19:10:00,10/27/2026 - 20:18,Theft,Investigation Pending,3900 block of Denton Service Ln
+2026-00286428,10/27/2026 22:52:00,10/27/2026 - 22:52,Assist Other Agency,CBE,4500 College Blvd
+2026-00286767,10/28/2026 14:29:00,10/28/2026 - 14:29,Recovered Stolen Property,CBE,University Blvd
+2026-00286819,10/28/2026 15:30:00,10/28/2026 - 15:35,Other Incident,CBE,8200 block of Paint Branch Dr
+2026-00286842,10/26/2026 08:00:00,10/28/2026 - 15:59,Theft,Active/Pending,4700 block of Rossborough Ln
+2026-00287137,10/28/2026 21:00:00,10/29/2026 - 01:53,Theft,Active/Pending,7600 block of Library Ln
+2026-00287176,10/28/2026 22:00:00,10/29/2026 - 02:42,Theft from Auto,Active/Pending,8400 block of Baltimore Ave
+2026-00287357,10/28/2026 23:45:00,10/29/2026 - 08:54,Injured/Sick Person,CBE,3900 block of Denton Service Ln
+2026-00287494,10/29/2026 00:30:00,10/29/2026 - 14:00,Theft,Investigation Pending,3900 block of Denton Service Ln
+2026-00287579,10/28/2026 16:00:00,10/29/2026 - 15:52,Theft from Auto,Investigation Pending,"5700 Rivertech Ct, 817 at 5700 Rivertech Ct"
+2026-00287584,10/27/2026 10:00:00,10/29/2026 - 16:26,Theft,Investigation Pending,7700 block of Regents Dr
+2026-00287667,10/29/2026 20:58:00,10/29/2026 - 20:58,Fire,CBE,Regents Dr
+2026-00287669,10/29/2026 21:36:00,10/29/2026 - 21:36,Injured/Sick Person,CBE,7900 block of Regents Dr
+2026-00287670,10/29/2026 21:42:00,10/29/2026 - 21:44,Damage to State Property,CBE,Campus Dr
+2026-00287677,10/29/2026 22:30:00,10/29/2026 - 22:30,Injured/Sick Person,CBE,Baltimore Ave
+2026-00287689,10/30/2026 00:17:00,10/30/2026 - 00:17,DWI/DUI,Arrest,7200 block of Baltimore Ave
+2026-00288146,10/29/2026 17:00:00,10/30/2026 - 08:55,Theft from Auto,Investigation Pending,3400 block of Tulane Dr
+2026-00288557,10/30/2026 22:24:00,10/30/2026 - 22:24,Injured/Sick Person,CBE,8000 block of La Plata Dr
+2026-00288566,10/30/2026 22:51:00,10/30/2026 - 22:51,Alcohol Violation,Arrest,Lot F
+2026-00288571,10/30/2026 23:00:00,10/30/2026 - 23:00,Disorderly Conduct,CBE,8100 block of La Plata Dr
+2026-00288641,10/31/2026 00:09:00,10/31/2026 - 00:09,Emergency Petition,CBE,8000 block of La Plata Dr
+2026-00288655,10/30/2025 22:36:00,10/31/2026 - 00:40,Accident,CBE,Baltimore Ave
+2026-00288681,10/31/2026 01:40:00,10/31/2026 - 01:40,Injured/Sick Person,CBE,8100 block of Paint Branch Dr
+2026-00288709,10/31/2026 02:09:00,10/31/2026 - 02:09,DWI/DUI,Arrest,Lot L
+2026-00288831,10/31/2026 06:31:00,10/31/2026 - 06:31,DWI/DUI,Arrest,Paint Branch Dr
+2026-00288880,10/31/2026 09:57:00,10/31/2026 - 09:57,Injured/Sick Person,CBE,3900 block of Denton Service Ln
+2026-00288895,10/30/2026 21:00:00,10/31/2026 - 11:49,Assist Other Agency,CBE,8300 block of Baltimore Ave
+2026-00289000,10/31/2026 15:53:00,10/31/2026 - 15:53,Emergency Petition,CBE,3800 block of Stadium Dr
+2026-00289086,10/31/2026 18:10:00,10/31/2026 - 20:02,Dept Property Damage/Loss,Active/Pending,7500 block of Baltimore Ave
+2026-00289088,10/31/2026 20:28:00,10/31/2026 - 20:28,Injured/Sick Person,CBE,"Frat 2, Sigma Alpha Mu, Sigma Alpha Mu Fraternity at 2 Fraternity Row"
+2026-00289157,10/31/2026 23:56:00,10/31/2026 - 23:56,DWI/DUI,Arrest,Baltimore Ave
+2026-00289161,11/01/2026 00:00:00,11/01/2026 - 00:00,Injured/Sick Person,CBE,3900 block of Denton Service Ln
+2026-00289166,11/01/2026 00:08:00,11/01/2026 - 00:08,Injured/Sick Person,CBE,8600 block of Boteler Ln
+2026-00289167,11/01/2026 00:25:00,11/01/2026 - 00:25,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00289170,11/01/2026 00:33:00,11/01/2026 - 00:33,Injured/Sick Person,CBE,7700 block of Regents Dr
+2026-00289195,11/01/2026 01:12:00,11/01/2026 - 01:12,Injured/Sick Person,CBE,4500 block of Knox Rd
+2026-00289194,11/01/2026 01:00:00,11/01/2026 - 01:15,Injured/Sick Person,CBE,6900 block of Preinkert Dr
+2026-00289207,11/01/2026 01:39:00,11/01/2026 - 01:39,Disorderly Conduct,Arrest,7400 block of Baltimore Ave
+2026-00289287,11/01/2026 02:54:00,11/01/2026 - 02:54,DWI/DUI,Arrest,5200 block of Greenbelt Rd
+2026-00289290,11/01/2026 02:58:00,11/01/2026 - 02:58,DWI/DUI,Arrest,Metzerott Rd
+2026-00289734,11/01/2026 16:40:00,11/01/2026 - 16:46,Assist Fire Department,CBE,4600 block of College Ave
+2026-00289743,10/29/2026 10:00:00,11/01/2026 - 17:19,Theft,Investigation Pending,7500 block of Calvert Service Ln
+2026-00289765,11/01/2026 02:00:00,11/01/2026 - 18:11,Theft,Investigation Pending,Chapel Field
+2026-00290554,09/21/2026 14:23:00,11/02/2026 - 10:12,Hate Bias Incident,CBE,"Hillel, Maryland Hillel, Rosenbloom Hillel Center at 7505 Yale Ave"
+2026-00290656,11/02/2026 12:11:00,11/02/2026 - 12:11,Emergency Petition,CBE,8000 block of Hagerstown Dr
+2026-00290684,11/02/2026 09:00:00,11/02/2026 - 13:04,Vandalism,Active/Pending,7600 block of Library Ln
+2026-00290701,11/02/2026 13:15:00,11/02/2026 - 13:31,Injured/Sick Person,CBE,8200 block of Alumni Dr
+2026-00290738,10/19/2026 13:30:00,11/02/2026 - 15:08,Injured Officer,CBE,11765 Saint Linus Dr
+2026-00290870,11/02/2026 12:55:00,11/02/2026 - 17:29,Harassment/Stalking,Active/Pending,8100 block of Paint Branch Dr
+2026-00290875,11/02/2026 17:07:00,11/02/2026 - 17:45,Theft,Unfounded,6800 block of Preinkert Dr
+2026-00290897,11/02/2026 19:48:00,11/02/2026 - 19:48,Injured/Sick Person,CBE,7500 block of Calvert Service Ln
+2026-00290898,11/02/2026 20:07:00,11/02/2026 - 20:07,Hazardous Condition,Active/Pending,7800 block of Regents Dr
+2026-00290913,11/01/2026 00:00:00,11/02/2026 - 20:57,Suspicious Person/Auto,Active/Pending,8000 block of La Plata Dr
+2026-00290984,11/02/2026 23:37:00,11/02/2026 - 23:37,Warrant/Summons Service,Arrest,Paint Branch Dr
+2026-00291388,11/02/2026 18:30:00,11/03/2026 - 09:35,Vandalism,Investigation Pending,Cambridge Quad
+2026-00291424,11/03/2026 10:12:00,11/03/2026 - 10:16,Police Information,Active/Pending,7500 block of Baltimore Ave
+2026-00291491,11/03/2026 13:27:00,11/03/2026 - 13:27,Injured/Sick Person,CBE,4100 block of Library Ln
+2026-00291504,10/28/2026 22:00:00,11/03/2026 - 14:02,Theft,Investigation Pending,3400 block of Tulane Dr
+2026-00291509,11/03/2026 14:20:00,11/03/2026 - 14:32,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00291688,11/03/2026 16:51:00,11/03/2026 - 16:51,Emergency Petition,CBE,7600 block of Library Ln
+2026-00291701,09/01/2025 00:00:00,11/03/2026 - 17:04,Vandalism,Investigation Pending,4000 block of Campus Dr
+2026-00291778,11/03/2026 19:00:00,11/03/2026 - 19:07,Injured/Sick Person,CBE,90 Stadium Dr
+2026-00291788,11/02/2026 12:00:00,11/03/2026 - 19:21,Assist Other Agency,CBE,4300 block of Hartwick Rd
+2026-00292352,10/31/2026 22:00:00,11/04/2026 - 11:38,Suspicious Activity,Investigation Pending,"Alpha Epsilon Phi, Alpha Epsilon Phi Sorority, Frat 11 at 11 Fraternity Row"
+2026-00292600,11/04/2026 17:30:00,11/04/2026 - 17:53,Fire,CBE,2005 Largo Rd
+2026-00292644,11/04/2026 18:48:00,11/04/2026 - 18:55,Alarm,Active/Pending,7000 block of 52nd Ave
+2026-00292665,11/04/2026 01:45:00,11/04/2026 - 19:58,Theft,Investigation Pending,4200 block of Farm Dr
+2026-00292689,11/04/2026 20:57:00,11/04/2026 - 20:57,Injured/Sick Person,CBE,8500 block of Paint Branch Dr
+2026-00293058,11/05/2026 06:25:00,11/05/2026 - 06:28,Accident,CBE,Campus Dr
+2026-00293092,11/05/2026 08:55:00,11/05/2026 - 08:59,Burglary,Arrest,7600 block of Mowatt Ln
+2026-00293105,10/01/2026 17:00:00,11/05/2026 - 09:37,Lost Property,CBE,8500 block of Paint Branch Dr
+2026-00293159,11/05/2026 12:45:00,11/05/2026 - 12:45,Injured/Sick Person,CBE,4100 block of Valley Dr
+2026-00293335,11/05/2026 05:38:00,11/05/2026 - 18:39,Theft,Active/Pending,4500 block of College Ave
+2026-00293423,11/05/2026 18:40:00,11/05/2026 - 22:11,Theft,Investigation Pending,7600 block of Baltimore Ave
+2026-00293613,11/06/2026 00:30:00,11/06/2026 - 00:30,Injured/Sick Person,CBE,8400 block of Baltimore Ave
+2026-00294027,11/06/2026 06:37:00,11/06/2026 - 06:37,Assist Other Agency,CBE,7500 block of Baltimore Ave
+2026-00294334,11/04/2026 13:00:00,11/06/2026 - 13:44,Theft,CBE,3800 block of Campus Dr
+2026-00294339,11/06/2026 11:00:00,11/06/2026 - 14:03,Police Information,CBE,Anacostia Building at 1 Physics Ellipse
+2026-00294341,11/04/2026 21:00:00,11/06/2026 - 14:12,Theft,Investigation Pending,7500 block of Regents Dr
+2026-00294342,11/06/2026 14:18:00,11/06/2026 - 14:18,Injured/Sick Person,CBE,4100 block of Campus Dr
+2026-00294353,11/06/2026 10:00:00,11/06/2026 - 15:19,Theft,Investigation Pending,4100 block of Stadium Dr
+2026-00294357,11/06/2026 11:00:00,11/06/2026 - 15:54,Fraud,CBE,3900 block of Campus Dr
+2026-00294558,11/06/2026 18:37:00,11/06/2026 - 18:42,Alcohol Violation,Arrest,Dickinson Ave
+2026-00294665,11/06/2026 19:20:00,11/06/2026 - 19:42,Theft,Investigation Pending,4100 block of Valley Dr
+2026-00294708,11/06/2026 20:35:00,11/06/2026 - 20:35,Warrant/Summons Service,Arrest,7500 block of Baltimore Ave
+2026-00295024,11/07/2026 01:35:00,11/07/2026 - 01:35,DWI/DUI,Arrest,University Blvd
+2026-00295027,11/07/2026 01:45:00,11/07/2026 - 01:45,Damaged Property,CBE,8200 block of Boteler Ln
+2026-00295030,11/07/2026 02:29:00,11/07/2026 - 02:29,Assist Other Agency,CBE,8700 block of Baltimore Ave
+2026-00295349,11/07/2026 11:06:00,11/07/2026 - 11:06,Injured/Sick Person,CBE,7500 block of Yale Ave
+2026-00295383,11/07/2026 13:29:00,11/07/2026 - 13:29,Injured/Sick Person,CBE,"Recreation Artificial Turf Field, Turf Field, Turf Fields"
+2026-00295388,11/07/2026 13:58:00,11/07/2026 - 13:58,Emergency Petition,CBE,8000 block of Regents Dr
+2026-00295417,11/07/2026 02:00:00,11/07/2026 - 15:45,Assist Other Agency,CBE,7300 block of Baltimore Ave
+2026-00295560,11/07/2026 18:00:00,11/07/2026 - 18:57,Other Incident,Active/Pending,14  Fraternity Row
+2026-00295803,11/08/2026 01:34:00,11/08/2026 - 01:34,DWI/DUI,Arrest,Metzerott Rd
+2026-00295916,11/08/2026 04:09:00,11/08/2026 - 04:09,DWI/DUI,Arrest,University Blvd
+2026-00295927,11/08/2026 04:46:00,11/08/2026 - 04:46,Emergency Petition,CBE,4200 block of Farm Dr
+2026-00296419,11/08/2026 16:53:00,11/08/2026 - 16:53,Suspicious Person/Auto,CBE,4200 block of Farm Dr
+2026-00296523,11/08/2026 20:19:00,11/08/2026 - 20:19,Damage to State Property,CBE,8400 block of Paint Branch Dr
+2026-00296753,11/09/2026 02:04:00,11/09/2026 - 02:04,DWI/DUI,Arrest,Paint Branch Dr
+2026-00297082,09/26/2026 17:30:00,11/09/2026 - 08:42,Dept Property Damage/Loss,Active/Pending,7100 block of 51st Ave
+2026-00297298,11/08/2026 11:48:00,11/09/2026 - 12:16,Extortion,Active/Pending,7600 block of Mowatt Ln
+2026-00297346,11/09/2026 13:50:00,11/09/2026 - 13:54,Emergency Petition,CBE,4200 block of Chapel Ln
+2026-00297450,11/09/2026 10:00:00,11/09/2026 - 16:44,Vandalism,Investigation Pending,Lot C1
+2026-00297535,11/09/2026 20:35:00,11/09/2026 - 20:35,Injured/Sick Person,CBE,4000 block of Stadium Dr
+2026-00297596,11/09/2026 22:28:00,11/09/2026 - 23:25,Damage to State Property,Active/Pending,7500 block of Mowatt Ln
+2026-00297767,11/10/2026 01:17:00,11/10/2026 - 01:17,DWI/DUI,Arrest,University Blvd
+2026-00298103,11/10/2026 11:20:00,11/10/2026 - 11:23,Emergency Petition,CBE,7000 block of Preinkert Dr
+2026-00298264,11/10/2026 14:00:00,11/10/2026 - 15:58,Emergency Petition,CBE,4200 block of Valley Dr
+2026-00298629,11/11/2026 00:06:00,11/11/2026 - 00:36,Other Incident,CBE,7500 block of Preinkert Dr
+2026-00298649,11/11/2026 01:19:00,11/11/2026 - 01:19,DWI/DUI,Arrest,University Blvd
+2026-00298657,11/11/2026 01:42:00,11/11/2026 - 01:42,Injured/Sick Person,CBE,6800 block of Preinkert Dr
+2026-00298667,11/11/2026 02:13:00,11/11/2026 - 02:13,Injured/Sick Person,CBE,8100 block of Baltimore Ave
+2026-00298839,11/11/2026 09:40:00,11/11/2026 - 09:43,Accident - Departmental,CBE,7000 block of 52nd Ave
+2026-00298882,11/11/2026 10:50:00,11/11/2026 - 11:01,Accident,CBE,Lot P2
+2026-00298941,11/11/2026 12:20:00,11/11/2026 - 12:24,Trespassing,CBE,8200 block of Alumni Dr
+2026-00298981,11/11/2026 13:45:00,11/11/2026 - 13:54,Suspicious Person/Auto,CBE,7800 block of Regents Dr
+2026-00298968,11/11/2026 13:57:00,11/11/2026 - 13:58,Accident,CBE,4100 block of Stadium Dr
+2026-00298988,11/11/2026 14:50:00,11/11/2026 - 14:57,Accident,CBE,4400 block of Rossborough Ln
+2026-00298990,11/11/2026 14:40:00,11/11/2026 - 14:59,Injured/Sick Person,CBE,7600 block of Baltimore Ave
+2026-00299104,11/11/2026 07:50:00,11/11/2026 - 16:05,Theft from Auto,Investigation Pending,5800 block of University Research Ct
+2026-00299163,11/09/2026 13:00:00,11/11/2026 - 17:58,Theft,Active/Pending,7600 block of Mowatt Ln
+2026-00299216,11/11/2026 08:30:00,11/11/2026 - 20:07,Stolen Motor Vehicle,Investigation Pending,5800 block of University Research Ct
+2026-00299276,11/11/2026 19:00:00,11/11/2026 - 22:57,Theft,Active/Pending,8300 block of Baltimore Ave
+2026-00299586,11/11/2026 19:56:00,11/12/2026 - 07:36,Police Information,CBE,3400 block of Tulane Dr
+2026-00299606,11/08/2026 06:46:00,11/12/2026 - 08:37,Other Incident,Active/Pending,3800 block of Golf Course Rd
+2026-00299756,11/12/2026 12:20:00,11/12/2026 - 12:30,Emergency Petition,CBE,4000 block of Fieldhouse Dr
+2026-00299768,11/12/2026 13:50:00,11/12/2026 - 14:05,Pedestrian Struck,Active/Pending,3900 block of Campus Dr
+2026-00299810,11/12/2026 16:26:00,11/12/2026 - 16:26,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00299818,11/12/2026 17:00:00,11/12/2026 - 17:00,Injured/Sick Person,CBE,7600 block of Library Ln
+2026-00299977,11/12/2026 19:45:00,11/12/2026 - 19:56,Peeping Tom,Arrest,4200 block of Farm Dr
+2026-00299985,11/12/2026 21:00:00,11/12/2026 - 21:37,Assist Other Agency,CBE,4300 block of Hartwick Rd
+2026-00300209,11/13/2026 01:35:00,11/13/2026 - 01:35,DWI/DUI,Arrest,Metzerott Rd
+2026-00300660,11/12/2026 20:00:00,11/13/2026 - 09:04,Other Incident,Active/Pending,7700 block of Alumni Dr
+2026-00300833,11/12/2026 18:00:00,11/13/2026 - 11:51,Assist Other Agency,CBE,3905 Lakehouse Rd
+2026-00300881,11/13/2026 13:53:00,11/13/2026 - 14:20,Accident,CBE,8100 block of Paint Branch Dr
+2026-00300915,11/13/2026 15:00:00,11/13/2026 - 15:13,Injured/Sick Person,CBE,4100 block of Valley Dr
+2026-00301212,11/13/2026 19:30:00,11/13/2026 - 20:19,Injured/Sick Person,CBE,8100 block of La Plata Dr
+2026-00301270,11/13/2026 22:14:00,11/13/2026 - 22:14,Injured/Sick Person,CBE,8500 block of Paint Branch Dr
+2026-00301360,11/12/2026 17:00:00,11/13/2026 - 23:51,Theft,Active/Pending,Discovery House at 4646 Graduate Way
+2026-00301435,11/14/2026 00:43:00,11/14/2026 - 00:43,DWI/DUI,Arrest,University Blvd
+2026-00301470,11/14/2026 01:10:00,11/14/2026 - 01:15,Alcohol Violation,Arrest,4500 block of College Ave
+2026-00301508,11/14/2026 01:38:00,11/14/2026 - 01:38,Damage to State Property,CBE,7600 block of Regents Dr
+2026-00301650,11/14/2026 09:05:00,11/14/2026 - 09:07,Suspicious Activity,CBE,8000 block of Regents Dr
+2026-00301662,11/14/2026 10:19:00,11/14/2026 - 10:19,Injured/Sick Person,CBE,8000 block of La Plata Dr
+2026-00301669,11/14/2026 10:57:00,11/14/2026 - 10:57,Assist Other Agency,CBE,9500 block of Baltimore Ave
+2026-00301761,11/07/2026 16:13:00,11/14/2026 - 15:13,Fraud,Active/Pending,3900 block of Denton Service Ln
+2026-00301811,11/14/2026 16:14:00,11/14/2026 - 16:14,CDS Violation,CBE,3800 block of Stadium Dr
+2026-00301906,11/14/2026 12:30:00,11/14/2026 - 18:23,Theft,Active/Pending,Lot XX1
+2026-00301938,11/14/2026 19:00:00,11/14/2026 - 19:33,Injured/Sick Person,CBE,7600 block of Baltimore Ave
+2026-00302006,11/14/2026 22:15:00,11/14/2026 - 22:16,Alcohol Violation,CBE,3900 block of Denton Service Ln
+2026-00302171,11/15/2026 01:45:00,11/15/2026 - 01:57,Assist Other Agency,CBE,8400 block of Baltimore Ave
+2026-00302172,11/15/2026 02:05:00,11/15/2026 - 02:05,DWI/DUI,Arrest,University Blvd
+2026-00302276,11/15/2026 05:10:00,11/15/2026 - 08:41,Accident,CBE,Lot Z
+2026-00302741,11/15/2026 16:00:00,11/15/2026 - 19:14,Theft,Investigation Pending,7500 block of Yale Ave
+2026-00302837,11/15/2026 22:50:00,11/15/2026 - 23:04,Assist Other Agency,CBE,5000 block of Berwyn Rd
+2026-00302877,11/15/2026 23:23:00,11/15/2026 - 23:43,Assist Other Agency,CBE,4700 block of Lakeland Rd
+2026-00302898,11/16/2026 00:13:00,11/16/2026 - 01:07,Assist Other Agency,CBE,Lakeland Rd
+2026-00302899,11/15/2026 23:30:00,11/16/2026 - 01:21,Assist Other Agency,CBE,8100 block of 48th Ave
+2026-00303106,11/16/2026 08:55:00,11/16/2026 - 09:02,Injured/Sick Person,CBE,7000 block of Preinkert Dr
+2026-00303128,11/16/2026 09:30:00,11/16/2026 - 09:34,Assist Other Agency,CBE,Knox Rd
+2026-00303270,11/16/2026 13:17:00,11/16/2026 - 13:17,Fire,CBE,4300 block of Rowalt Dr
+2026-00303272,10/31/2026 20:00:00,11/16/2026 - 13:24,Theft,Investigation Pending,7400 block of Princeton Ave
+2026-00303289,10/31/2026 18:00:00,11/16/2026 - 14:01,Lost Property,CBE,4200 block of Campus Dr
+2026-00303302,11/16/2026 14:20:00,11/16/2026 - 14:29,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00303624,11/16/2026 20:00:00,11/16/2026 - 23:12,Theft,Investigation Pending,3800 block of Stadium Dr
+2026-00304066,11/17/2026 09:40:00,11/17/2026 - 09:50,Injured/Sick Person,CBE,300 block of Ehrensberger Dr
+2026-00304187,11/17/2026 12:35:00,11/17/2026 - 12:35,Other Incident,CBE,7800 block of Regents Dr
+2026-00304255,11/17/2026 12:20:00,11/17/2026 - 16:06,Theft,Investigation Pending,4100 block of Campus Dr
+2026-00304300,11/17/2026 14:30:00,11/17/2026 - 16:59,Accident,Investigation Pending,Lot 1b
+2026-00304586,11/17/2026 22:00:00,11/17/2026 - 23:05,Suspicious Activity,Active/Pending,3900 block of Denton Service Ln
+2026-00304632,11/18/2026 00:12:00,11/18/2026 - 00:12,Injured/Sick Person,CBE,6900 block of Preinkert Dr
+2026-00304635,11/18/2026 00:16:00,11/18/2026 - 00:16,Injured/Sick Person,CBE,4200 block of Lehigh Rd
+2026-00305111,11/18/2026 11:50:00,11/18/2026 - 12:01,Injured/Sick Person,CBE,7700 block of Alumni Dr
+2026-00305137,11/17/2026 14:22:00,11/18/2026 - 13:45,Fraud,CBE,8000 block of Regents Dr
+2026-00305141,11/18/2026 13:57:00,11/18/2026 - 13:57,Suspicious Activity,CBE,3900 block of Metzerott Rd
+2026-00305143,11/18/2026 13:00:00,11/18/2026 - 14:30,Assault,CBE,4100 block of Stadium Dr
+2026-00305157,11/18/2026 14:00:00,11/18/2026 - 16:16,Pedestrian Struck,Active/Pending,8200 block of Paint Branch Dr
+2026-00305189,11/18/2026 17:12:00,11/18/2026 - 17:12,Injured/Sick Person,CBE,6900 block of Preinkert Dr
+2026-00305323,11/18/2026 19:33:00,11/18/2026 - 19:33,Damage to State Property,CBE,4200 block of Farm Dr
+2026-00305428,11/18/2026 22:11:00,11/18/2026 - 22:11,Trespassing,CBE,3900 block of Metzerott Rd
+2026-00305657,11/19/2026 00:55:00,11/19/2026 - 00:55,DWI/DUI,Arrest,University Blvd
+2026-00305857,11/18/2026 15:50:00,11/19/2026 - 09:30,Theft,Investigation Pending,7600 block of Mowatt Ln
+2026-00305858,11/09/2026 14:00:00,11/19/2026 - 09:39,Theft,Unfounded,Union Dr / Presidential Dr
+2026-00305866,11/19/2026 10:30:00,11/19/2026 - 10:56,Injured/Sick Person,CBE,Technology Dr
+2026-00305865,11/18/2026 22:00:00,11/19/2026 - 10:57,Missing Person/Runaway,CBE,Paint Branch Dr
+2026-00305973,11/19/2026 16:19:00,11/19/2026 - 16:19,Accident,CBE,Stadium Dr
+2026-00306060,11/19/2026 15:20:00,11/19/2026 - 18:23,Theft,Active/Pending,4100 block of Campus Dr
+2026-00306092,11/19/2026 01:30:00,11/19/2026 - 19:10,Hate Bias Incident,CBE,3900 block of Denton Service Ln
+2026-00306420,11/20/2026 00:53:00,11/20/2026 - 00:53,Injured/Sick Person,CBE,8100 block of La Plata Dr
+2026-00306506,11/20/2026 01:48:00,11/20/2026 - 01:48,Injured/Sick Person,CBE,4300 block of Knox Rd
+2026-00306601,11/20/2026 02:52:00,11/20/2026 - 02:52,DWI/DUI,Arrest,University Blvd
+2026-00306705,11/20/2026 04:58:00,11/20/2026 - 04:58,Suspicious Activity,Active/Pending,Discovery House at 4646 Graduate Way
+2026-00306926,11/20/2026 12:33:00,11/20/2026 - 12:33,Emergency Petition,CBE,McKeldin Mall
+2026-00307471,11/20/2026 23:39:00,11/20/2026 - 23:39,DWI/DUI,Arrest,University Blvd
+2026-00307525,11/21/2026 00:47:00,11/21/2026 - 00:47,Injured/Sick Person,CBE,4400 block of Stadium Dr
+2026-00307590,11/21/2026 01:15:00,11/21/2026 - 01:21,Assist Other Agency,Active/Pending,4500 block of College Ave
+2026-00307831,11/21/2026 06:41:00,11/21/2026 - 09:28,Stolen Motor Vehicle,Active/Pending,8400 block of Baltimore Ave
+2026-00307872,11/21/2026 10:57:00,11/21/2026 - 10:57,Injured/Sick Person,CBE,UMGC Hotel at 348 Ehrensberger Dr
+2026-00308171,11/21/2026 20:27:00,11/21/2026 - 20:27,Injured/Sick Person,CBE,3900 block of Denton Service Ln
+2026-00308205,11/21/2026 22:00:00,11/21/2026 - 22:15,Theft,Investigation Pending,3900 block of Denton Service Ln
+2026-00308237,11/21/2026 22:30:00,11/21/2026 - 22:49,Injured/Sick Person,CBE,3900 block of Campus Dr
+2026-00308411,11/22/2026 00:35:00,11/22/2026 - 02:35,DWI/DUI,Arrest,University Blvd
+2026-00308717,11/19/2026 21:00:00,11/22/2026 - 13:04,Theft from Auto,Active/Pending,Lot 11b
+2026-00308858,11/21/2026 20:00:00,11/22/2026 - 16:17,Rape,Active/Pending,7500 block of Calvert Service Ln
+2026-00309347,11/23/2026 03:20:00,11/23/2026 - 03:37,Injured/Sick Person,CBE,4200 block of Farm Dr
+2026-00309456,11/23/2026 08:43:00,11/23/2026 - 08:43,Other Incident,CBE,4200 block of Campus Dr
+2026-00309555,11/23/2026 12:06:00,11/23/2026 - 12:06,Injured/Sick Person,CBE,4400 block of Stadium Dr
+2026-00309879,11/13/2026 20:00:00,11/23/2026 - 16:44,Theft,Investigation Pending,7500 block of Mowatt Ln
+2026-00309961,11/23/2026 17:45:00,11/23/2026 - 17:49,Emergency Petition,CBE,4200 block of Valley Dr
+2026-00310198,11/23/2026 16:00:00,11/23/2026 - 23:41,Theft,Investigation Pending,7200 block of Preinkert Dr
+2026-00310204,11/23/2026 23:25:00,11/23/2026 - 23:42,Hate Bias Incident,CBE,8000 block of La Plata Dr
+2026-00310549,11/22/2026 14:43:00,11/24/2026 - 11:26,Theft from Auto,Unfounded,4100 block of Union Ln
+2026-00310961,11/24/2026 23:42:00,11/24/2026 - 23:42,Injured/Sick Person,CBE,8200 block of Paint Branch Dr
+2026-00311316,11/24/2026 15:30:00,11/25/2026 - 11:01,Dept Property Damage/Loss,CBE,5100 block of College Ave
+2026-00311434,11/25/2026 09:00:00,11/25/2026 - 14:28,Theft,Active/Pending,7600 block of Mowatt Ln
+2026-00311438,11/23/2026 21:00:00,11/25/2026 - 14:59,Theft,Active/Pending,7600 block of Mowatt Ln
+2026-00311835,11/25/2026 22:44:00,11/25/2026 - 22:44,Suspicious Activity,CBE,7500 block of Mowatt Ln
+2026-00311845,11/25/2026 23:00:00,11/25/2026 - 23:13,Assist Other Agency,CBE,Baltimore Ave
+2026-00311848,11/25/2026 23:27:00,11/25/2026 - 23:27,Injured/Sick Person,CBE,Baltimore Ave
+2026-00311856,11/26/2026 00:02:00,11/26/2026 - 00:02,DWI/DUI,Arrest,University Blvd
+2026-00311857,11/26/2026 00:06:00,11/26/2026 - 00:06,DWI/DUI,Arrest,University Blvd
+2026-00311910,11/26/2026 02:06:00,11/26/2026 - 02:06,DWI/DUI,Arrest,University Blvd
+2026-00312612,11/26/2026 20:00:00,11/26/2026 - 21:30,Stolen Motor Vehicle,Active/Pending,Lot 11b
+2026-00312792,11/27/2026 01:32:00,11/27/2026 - 01:32,DWI/DUI,Arrest,Campus Dr
+2026-00314172,11/28/2026 08:39:00,11/28/2026 - 08:39,DWI/DUI,Arrest,University Blvd
+2026-00314340,11/28/2026 15:44:00,11/28/2026 - 15:44,Injured/Sick Person,CBE,"Capital One Field, Football Stadium, SECU Stadium"
+2026-00314409,11/28/2026 17:50:00,11/28/2026 - 18:00,Disorderly Conduct,CBE,"Capital One Field, Football Stadium, SECU Stadium"
+2026-00314425,11/28/2026 18:47:00,11/28/2026 - 18:24,Injured/Sick Person,CBE,90 Stadium Dr
+2026-00314705,11/28/2026 23:54:00,11/28/2026 - 23:54,Assist Other Agency,CBE,University Blvd
+2026-00314768,11/29/2026 02:12:00,11/29/2026 - 02:12,Injured/Sick Person,CBE,Knox Rd
+2026-00315825,11/30/2026 05:20:00,11/30/2026 - 05:24,Injured/Sick Person,CBE,4200 block of Stadium Dr
+2026-00315857,11/30/2026 04:00:00,11/30/2026 - 07:02,Damage to State Property,CBE,7600 block of Mowatt Ln
+2026-00315946,11/30/2026 02:00:00,11/30/2026 - 09:22,Assist Other Agency,CBE,4300 block of Hartwick Rd
+2026-00315995,11/30/2026 10:45:00,11/30/2026 - 10:46,Warrant/Summons Service,Arrest,Campus Dr
+2026-00316089,11/27/2026 12:00:00,11/30/2026 - 12:01,Theft,Active/Pending,8000 block of La Plata Dr
+2026-00316097,11/21/2026 09:00:00,11/30/2026 - 12:27,Theft,Active/Pending,Barry P. Gossett Basketball Performance Center at 8454 Paint Branch Dr
+2026-00316308,11/30/2026 13:00:00,11/30/2026 - 15:57,Harassment/Stalking,Active/Pending,3900 block of Campus Dr
+2026-00316316,11/30/2026 16:45:00,11/30/2026 - 16:52,Accident,CBE,Baltimore Ave
+2026-00316606,11/30/2026 23:36:00,11/30/2026 - 23:36,Dept Property Damage/Loss,CBE,7500 block of Baltimore Ave
